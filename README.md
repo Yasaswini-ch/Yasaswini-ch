@@ -7,9 +7,9 @@
 <a href="https://portofolio-beta-eosin.vercel.app/"><img src="./assets/links/portfolio.svg" width="20%" align="top" alt="Portfolio"></a><a href="https://linkedin.com/in/yasaswini-chebolu"><img src="./assets/links/linkedin.svg" width="20%" align="top" alt="LinkedIn"></a><a href="https://medium.com/@yasaswinichebolu94"><img src="./assets/links/medium.svg" width="20%" align="top" alt="Medium"></a><a href="mailto:cheboluyasaswini@gmail.com"><img src="./assets/links/mail.svg" width="20%" align="top" alt="Email"></a><a href="https://github.com/Yasaswini-ch?tab=repositories"><img src="./assets/links/github.svg" width="20%" align="top" alt="GitHub repositories"></a>
 
 <img src="./assets/about.svg" width="100%" align="top" alt="About: Yasaswini Chebolu, AI/ML engineer and open-source contributor. B.Tech CS and ML at GVPCEW, Andhra Pradesh, India. Focus on ML for health, climate and privacy. Open to collaborations, research and mentoring.">
-<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 6 total stars; 1203 contributions in 2026, 1607 all time; 10 pull requests (8 merged); current streak 1 day, longest 14 days; 5 followers; 12 forks; member since May 2023; 65 public repos. Top languages: Python, C++, Cython, Jupyter Notebook, C.">
+<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 6 total stars; 1204 contributions in 2026, 1608 all time; 10 pull requests (8 merged); current streak 1 day, longest 14 days; 5 followers; 12 forks; member since May 2023; 65 public repos. Top languages: Python, C++, Cython, Jupyter Notebook, C.">
 
-<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,215 contributions, busiest day October 3 with 56.">
+<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,216 contributions, busiest day October 3 with 56.">
 
 <img src="./assets/projects.svg" width="100%" align="top" alt="Projects">
 
