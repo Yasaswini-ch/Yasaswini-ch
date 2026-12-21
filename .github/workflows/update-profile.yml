@@ -1,0 +1,66 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 6 * * *"     # daily, 06:17 UTC
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "tools/profile/*.py"
+      - "tools/profile/icons.json"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write            # needed to commit the refreshed files
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # pinned so the embedded fonts stay byte-identical between runs
+      - name: Install dependencies
+        run: pip install fonttools==4.62.1 brotli==1.2.0 pillow
+
+      - name: Fetch data
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}   # optional: adds private contributions
+          GITHUB_TOKEN: ${{ github.token }}             # fallback: public data only
+        run: python tools/profile/fetch.py
+
+      - name: Grow the whale
+        uses: PramudithaN/git-tulkun@v1.2.0
+        continue-on-error: true       # the profile still renders if the whale step fails
+        with:
+          login: Yasaswini-ch
+          view: side
+          commit: "false"             # the GIF is embedded into assets/whale.svg instead
+
+      - name: Render SVGs
+        run: python tools/profile/render.py
+
+      - name: Update README
+        run: python tools/profile/readme.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/profile/data assets README.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Refresh profile stats"
+            git push
+          fi
