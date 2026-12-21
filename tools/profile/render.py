@@ -436,6 +436,7 @@ HACKS = [
     ("2026-11", "NASA Space Apps Challenge 2026", "Fire Harmonize", AMBER),
     ("2026-10", "Global Hack Week", "umbrella-checker", CYAN),
     ("2026-09", "iQOO City Battles 2026", "bill-compliance-scanner", MAGENTA),
+    ("2026-09", "Women Who Master × Logitech", "Zonal #7 · Finalist", MAGENTA),
     ("2026-07", "NSRI Summer Research Hackathon 2026", "Health track · research", PURPLE),
     ("2025-11", "Vibeathon '25", "MindMap.AI", VIOLET),
     ("2025-10", "NASA Space Apps Challenge 2025", "Reykjanes SAR", VIOLET),
@@ -466,6 +467,7 @@ def build_hackathons():
 # ───────────────────────── achievements / open source / learning ─────────────────────────
 ACHIEVEMENTS = [
     ("NSRI SUMMER RESEARCH HACKATHON", "Top 5 Health Track · #26 of 100 Finalists", GREEN),
+    ("WOMEN WHO MASTER × LOGITECH", "Vizag Zonal Rank #7 · Grand Finalist", MAGENTA),
     ("NASA SPACE APPS CHALLENGE", "Global Finalist · Top 105", AMBER),
     ("HARVARD ALP", "Accelerated Leadership Program", MAGENTA),
     ("MCKINSEY FORWARD", "Strategic development program", CYAN),
@@ -674,15 +676,14 @@ def build_article_row(a, i):
                      desc=f"{title}. Updated {date}. {rc} stars.", text=text)
 
 
-def build_verify_link():
-    label = " verify the NSRI 2026 result on nsri-hackathon.org"
+def build_verify_link(label=" verify the NSRI 2026 result on nsri-hackathon.org", title="Verify the NSRI result",
+                      desc="Official NSRI Summer Research Hackathon 2026 results page"):
     ax = X + 14 + len(label) * 7.8 + 8
     body = f'''<g class="ln" style="animation-delay:.3s">
 <text x="{X}" y="26" style="font-size:13px"><tspan class="gr">&gt;&gt;</tspan><tspan fill="{GREEN}">{e(label)}</tspan></text>
 <path d="M{ax} 26l8-8M{ax+2} 18h6v6" fill="none" stroke="{GREEN}" stroke-width="1.5"/>
 </g>'''
-    return slice_svg(40, body, title="Verify the NSRI result", desc="Official NSRI Summer Research Hackathon 2026 results page",
-                     text=">>" + label)
+    return slice_svg(40, body, title=title, desc=desc, text=">>" + label)
 
 
 def build_writing_more():
@@ -929,6 +930,8 @@ def main():
     write("hackathons.svg", build_hackathons())
     write("achievements.svg", build_achievements())
     write("nsri-link.svg", build_verify_link())
+    write("wwm-link.svg", build_verify_link(" verify the zonal ranking on aspireforher.com", "Verify the Women Who Master ranking",
+                                            "Official Women Who Master 2026 zonal winners page"))
     write("open-source.svg", build_opensource())
     write("learning.svg", build_learning())
     if GIF.exists():
