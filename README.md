@@ -6,9 +6,9 @@
 
 <a href="https://portofolio-beta-eosin.vercel.app/"><img src="./assets/links/portfolio.svg" width="20%" align="top" alt="Portfolio"></a><a href="https://linkedin.com/in/yasaswini-chebolu"><img src="./assets/links/linkedin.svg" width="20%" align="top" alt="LinkedIn"></a><a href="https://medium.com/@yasaswinichebolu94"><img src="./assets/links/medium.svg" width="20%" align="top" alt="Medium"></a><a href="mailto:cheboluyasaswini@gmail.com"><img src="./assets/links/mail.svg" width="20%" align="top" alt="Email"></a><a href="https://github.com/Yasaswini-ch?tab=repositories"><img src="./assets/links/github.svg" width="20%" align="top" alt="GitHub repositories"></a>
 
-<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 6 total stars; 1202 contributions in 2026, 1202 all time; 0 pull requests (0 merged); current streak 0 days, longest 14 days; 5 followers; 12 forks; member since May 2023; 65 public repos. Top languages: Python, Jupyter Notebook, JavaScript, TypeScript, HTML.">
+<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 6 total stars; 1197 contributions in 2026, 1601 all time; 10 pull requests (8 merged); current streak 1 day, longest 14 days; 5 followers; 12 forks; member since May 2023; 65 public repos. Top languages: Python, C++, Cython, Jupyter Notebook, C.">
 
-<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,202 contributions, busiest day October 3 with 56.">
+<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,209 contributions, busiest day October 3 with 56.">
 
 <img src="./assets/projects.svg" width="100%" align="top" alt="Projects">
 
@@ -23,7 +23,7 @@
 <img src="./assets/writing.svg" width="100%" align="top" alt="Recently updated repositories">
 
 <!-- writing:start -->
-<a href="https://github.com/Yasaswini-ch/mol2pat"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="mol2pat — Calibrated, uncertainty-aware ML for human pharmacokinetics… — updated 2026-12-19, 0 stars"></a>
+<a href="https://github.com/Yasaswini-ch/mol2pat"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="mol2pat — Calibrated, uncertainty-aware ML for human pharmacokinetics… — updated 2026-12-21, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/Hybrid-MLGA-CFLP"><img src="./assets/writing/post-2.svg" width="100%" align="top" alt="Hybrid-MLGA-CFLP — Hybrid Machine Learning + Genetic Algorithm solver for the… — updated 2026-11-24, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/Fire-harmonize"><img src="./assets/writing/post-3.svg" width="100%" align="top" alt="Fire-harmonize — Harmonized MODIS and VIIRS active-fire records from NASA… — updated 2026-11-15, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/snap-safe-india"><img src="./assets/writing/post-4.svg" width="100%" align="top" alt="snap-safe-india — Photo privacy agent for India: it looks at your photo like… — updated 2026-11-02, 1 stars"></a>
