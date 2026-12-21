@@ -674,6 +674,17 @@ def build_article_row(a, i):
                      desc=f"{title}. Updated {date}. {rc} stars.", text=text)
 
 
+def build_verify_link():
+    label = " verify the NSRI 2026 result on nsri-hackathon.org"
+    ax = X + 14 + len(label) * 7.8 + 8
+    body = f'''<g class="ln" style="animation-delay:.3s">
+<text x="{X}" y="26" style="font-size:13px"><tspan class="gr">&gt;&gt;</tspan><tspan fill="{GREEN}">{e(label)}</tspan></text>
+<path d="M{ax} 26l8-8M{ax+2} 18h6v6" fill="none" stroke="{GREEN}" stroke-width="1.5"/>
+</g>'''
+    return slice_svg(40, body, title="Verify the NSRI result", desc="Official NSRI Summer Research Hackathon 2026 results page",
+                     text=">>" + label)
+
+
 def build_writing_more():
     body = f'''<g class="ln" style="animation-delay:.7s">
 <text x="{X}" y="26" style="font-size:13px"><tspan class="gr">&gt;&gt;</tspan><tspan class="cy"> browse all repositories</tspan></text>
@@ -917,6 +928,7 @@ def main():
         write(f"card-{p['slug']}.svg", build_card(p, "L" if i % 2 == 0 else "R", 0.3 + i * 0.12, stars))
     write("hackathons.svg", build_hackathons())
     write("achievements.svg", build_achievements())
+    write("nsri-link.svg", build_verify_link())
     write("open-source.svg", build_opensource())
     write("learning.svg", build_learning())
     if GIF.exists():
