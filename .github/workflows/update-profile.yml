@@ -45,6 +45,7 @@ jobs:
         with:
           login: Yasaswini-ch
           view: side
+          window: rolling
           commit: "false"             # the GIF is embedded into assets/whale.svg instead
 
       - name: Render SVGs
