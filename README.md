@@ -1,235 +1,38 @@
-<div align="center">
-
-<!-- Animated Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Hey+there!+I'm+Yasaswini+Chebolu+%F0%9F%91%8B;AI+%7C+ML+Engineer+%7C+Open+Source+Enthusiast;" alt="Typing SVG" />
-
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://github.com/Yasaswini-ch)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yasaswini-chebolu)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yasaswinichebolu94)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cheboluyasaswini@gmail.com)
-
-</div>
-
-<br>
-
-## 🚀 About Me
-
-```python
-class YasaswiniChebolu:
-    def __init__(self):
-        self.name = "Yasaswini Chebolu"
-        self.role = "AI/ML Engineer & Open Source Contributor"
-        self.location = "Andhra Pradesh, India 🇮🇳"
-        self.education = "B.Tech in CS & ML @ GVPCEW"
-        
-    def current_focus(self):
-        return [
-            "🤖 Building AI-powered solutions for real-world impact",
-            "🌍 Contributing to open source (GSSoC'25, Open Source Connect India)",
-            "📊 Machine Learning & Deep Learning projects",
-            "☀️ Sustainable tech solutions (SOLAR-AI)",
-            "📝 Writing about AI/ML on Medium"
-        ]
-    
-    def achievements(self):
-        return {
-            "leadership": ["Harvard ALP Scholar", "McKinsey Forward Program", "ML Lead @ GDG"],
-            "competitions": ["NASA Space Apps Challenge Finalist (Top 105 Global)"],
-            "open_source": ["5+ merged PRs", "100+ students mentored"]
-        }
-```
-
-<br>
-
-## 💻 Tech Stack
-
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100"><img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
+
+<img src="./assets/header.svg" width="100%" align="top" alt="Yasaswini Chebolu â€” AI and ML engineer and open-source contributor. NASA Space Apps finalist, ML Lead at GDG.">
+
+<img src="./assets/links.svg" width="100%" align="top" alt="Links">
+
+<a href="https://portofolio-beta-eosin.vercel.app/"><img src="./assets/links/portfolio.svg" width="20%" align="top" alt="Portfolio"></a><a href="https://linkedin.com/in/yasaswini-chebolu"><img src="./assets/links/linkedin.svg" width="20%" align="top" alt="LinkedIn"></a><a href="https://medium.com/@yasaswinichebolu94"><img src="./assets/links/medium.svg" width="20%" align="top" alt="Medium"></a><a href="mailto:cheboluyasaswini@gmail.com"><img src="./assets/links/mail.svg" width="20%" align="top" alt="Email"></a><a href="https://github.com/Yasaswini-ch?tab=repositories"><img src="./assets/links/github.svg" width="20%" align="top" alt="GitHub repositories"></a>
+
+<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 6 total stars; 1202 contributions in 2026, 1202 all time; 0 pull requests (0 merged); current streak 0 days, longest 14 days; 5 followers; 12 forks; member since May 2023; 65 public repos. Top languages: Python, Jupyter Notebook, JavaScript, TypeScript, HTML.">
+
+<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,202 contributions, busiest day October 3 with 56.">
+
+<img src="./assets/projects.svg" width="100%" align="top" alt="Projects">
+
+<a href="https://github.com/Yasaswini-ch/snap-safe-india"><img src="./assets/card-snap-safe-india.svg" width="50%" align="top" alt="Snap Safe India. Photo privacy agent: finds what gives you away in a photo, hides only that, and checks again. Telugu, Hindi, Tamil."></a><a href="https://github.com/Yasaswini-ch/Fire-harmonize"><img src="./assets/card-Fire-harmonize.svg" width="50%" align="top" alt="Fire Harmonize. Harmonized MODIS and VIIRS active-fire records from NASA FIRMS. NASA Space Apps 2026."></a>
+<a href="https://github.com/Yasaswini-ch/reykjanes-sar-analysis"><img src="./assets/card-reykjanes-sar-analysis.svg" width="50%" align="top" alt="Reykjanes SAR Analysis. Volcano monitoring with radar, NASA Space Apps 2025."></a><a href="https://github.com/Yasaswini-ch/kachra-satya"><img src="./assets/card-kachra-satya.svg" width="50%" align="top" alt="Kachra Satya. Every waste promise deserves a receipt. Code for a Billion hackathon, waste management track."></a>
+<img src="./assets/achievements.svg" width="100%" align="top" alt="Achievements: NASA Space Apps Global Finalist (Top 105), Harvard ALP, McKinsey Forward, ML Lead at GDG On-Campus GVPCEW, GDG Solutions Global Nominee, Open Source Connect India NexFellow.">
+<img src="./assets/open-source.svg" width="100%" align="top" alt="Open source: 100+ students mentored, 5+ merged PRs, GSSoC 2025 campus ambassador, Open Source Connect India 2025 fellow.">
+<img src="./assets/learning.svg" width="100%" align="top" alt="Currently learning: advanced RAG, vector databases, multi-modal AI, MLOps, edge AI, platform engineering.">
+<img src="./assets/whale.svg" width="100%" align="top" alt="A pixel-art whale that grows with my GitHub contributions.">
+<img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack">
+
+<img src="./assets/writing.svg" width="100%" align="top" alt="Recently updated repositories">
+
+<!-- writing:start -->
+<a href="https://github.com/Yasaswini-ch/mol2pat"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="mol2pat — Calibrated, uncertainty-aware ML for human pharmacokinetics… — updated 2026-12-19, 0 stars"></a>
+<a href="https://github.com/Yasaswini-ch/Hybrid-MLGA-CFLP"><img src="./assets/writing/post-2.svg" width="100%" align="top" alt="Hybrid-MLGA-CFLP — Hybrid Machine Learning + Genetic Algorithm solver for the… — updated 2026-11-24, 0 stars"></a>
+<a href="https://github.com/Yasaswini-ch/Fire-harmonize"><img src="./assets/writing/post-3.svg" width="100%" align="top" alt="Fire-harmonize — Harmonized MODIS and VIIRS active-fire records from NASA… — updated 2026-11-15, 0 stars"></a>
+<a href="https://github.com/Yasaswini-ch/snap-safe-india"><img src="./assets/writing/post-4.svg" width="100%" align="top" alt="snap-safe-india — Photo privacy agent for India: it looks at your photo like… — updated 2026-11-02, 1 stars"></a>
+<a href="https://github.com/Yasaswini-ch/Visual_Bisect"><img src="./assets/writing/post-5.svg" width="100%" align="top" alt="Visual_Bisect — updated 2026-10-30, 0 stars"></a>
+<!-- writing:end -->
+
+<a href="https://github.com/Yasaswini-ch?tab=repositories"><img src="./assets/writing/all-articles.svg" width="100%" align="top" alt="Browse all repositories"></a>
+
+<img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
+
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <br>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-</p>
-
-<br>
-
-## 🏆 Achievements & Leadership
-
-<div align="center">
-
-| 🎓 Leadership Programs | 🏅 Recognition |
-|:---|:---|
-| 🏛️ **Harvard ALP** - Accelerated Leadership Program | 🚀 **NASA Space Apps Challenge** - Global Finalist (Top 105) |
-| 💼 **McKinsey Forward Program** - Strategic Development | 🌟 **GDG Solutions** - Global Nominee |
-| 👥 **ML Lead @ GDG On-Campus GVPCEW** | 🔥 **Open Source Connect India** - NexFellow |
-
-</div>
-
-<br>
-
-## 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### ☀️ SOLAR-AI
-*AI-powered rooftop solar potential assessment*
-
-- 🎯 20% accuracy improvement in solar estimation
-- 🗺️ Geospatial & environmental data analysis
-- ⚡ ML-based modeling for sustainable energy
-- 🚀 30% faster prototyping with LLM-assisted dev
-
-**Tech:** `Python` `ML` `Geospatial Analysis`
-
-</td>
-<td width="50%">
-
-### 📜 Legal/Policy RAG System
-*AI for complex legal document interpretation*
-
-- 🤖 OpenAI + FAISS vector database
-- 📄 Unstructured document processing
-- 🎯 Query answering with cited evidence
-- ⚖️ Policy & legal document analysis
-
-**Tech:** `OpenAI` `LangChain` `FAISS` `Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🐄 Reviving Indian Cow Breeds
-*Data-driven sustainability for indigenous breeds*
-
-- 📊 ML model for breed sustainability metrics
-- 🌾 Agricultural policy support through AI
-- 📈 Data analytics for conservation efforts
-
-**Tech:** `Python` `ML` `Data Analytics`
-
-</td>
-<td width="50%">
-
-### 🌋 Reykjanes SAR Analysis
-*Volcanic monitoring through radar analysis*
-
-- 📡 SAR data processing & interpretation
-- 🗺️ Geological change detection
-- ⚠️ Early warning system research support
-
-**Tech:** `Python` `Geospatial Analysis` `QGIS`
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🎯 Open Source Contributions
-
-<div align="center">
-
-### 🌸 GSSoC'25 Campus Ambassador | 🔥 Open Source Connect India 2025
-
-</div>
-
-- 🎤 Conducted workshops for **100+ students** on open-source best practices
-- 🤝 Mentored contributors on live repositories and collaborative workflows
-- ✅ **5+ merged PRs** to production repositories improving code quality
-- 📖 Enhanced documentation and streamlined development processes
-
-<br>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yasaswini-ch&theme=radical&hide_border=true&background=0D1117&stroke=6A5ACD&ring=6A5ACD&fire=FF6B6B&currStreakLabel=6A5ACD" alt="GitHub Streak" width="49%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yasaswini-ch&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6A5ACD&line=6A5ACD&point=FF6B6B" alt="Contribution Graph" width="95%"/>
-</p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
-</div>
-
-<br>
-
-## 🌱 Currently Learning
-
-<table>
-<tr>
-<td width="50%">
-
-```diff
-+ Advanced RAG architectures
-+ Vector databases & embeddings
-+ Multi-modal AI systems
-```
-
-</td>
-<td width="50%">
-
-```diff
-+ MLOps & model deployment
-+ Edge AI & optimization
-+ Platform Engineering
-```
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 💬 Let's Connect!
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="300">
-
-**I'm always excited to collaborate on:**
-
-🤝 Open source ML/AI projects • 🚀 Innovative AI applications • 🌍 Sustainability-focused tech
-
-📊 Research collaborations • ✍️ Technical writing & knowledge sharing
-
-<br>
-
-### 📧 cheboluyasaswini@gmail.com
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Yasaswini-ch&color=blueviolet&style=flat-square)
-
-**Made with 💜 by [Yasaswini Chebolu](https://github.com/Yasaswini-ch)**
-
-*"Building the future, one algorithm at a time"* ✨
-
-</div>
