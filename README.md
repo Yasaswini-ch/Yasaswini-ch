@@ -6,14 +6,16 @@
 
 <a href="https://portofolio-beta-eosin.vercel.app/"><img src="./assets/links/portfolio.svg" width="20%" align="top" alt="Portfolio"></a><a href="https://linkedin.com/in/yasaswini-chebolu"><img src="./assets/links/linkedin.svg" width="20%" align="top" alt="LinkedIn"></a><a href="https://medium.com/@yasaswinichebolu94"><img src="./assets/links/medium.svg" width="20%" align="top" alt="Medium"></a><a href="mailto:cheboluyasaswini@gmail.com"><img src="./assets/links/mail.svg" width="20%" align="top" alt="Email"></a><a href="https://github.com/Yasaswini-ch?tab=repositories"><img src="./assets/links/github.svg" width="20%" align="top" alt="GitHub repositories"></a>
 
-<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 6 total stars; 1200 contributions in 2026, 1604 all time; 10 pull requests (8 merged); current streak 1 day, longest 14 days; 5 followers; 12 forks; member since May 2023; 65 public repos. Top languages: Python, C++, Cython, Jupyter Notebook, C.">
+<img src="./assets/about.svg" width="100%" align="top" alt="About: Yasaswini Chebolu, AI/ML engineer and open-source contributor. B.Tech CS and ML at GVPCEW, Andhra Pradesh, India. Focus on ML for health, climate and privacy. Open to collaborations, research and mentoring.">
+<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 6 total stars; 1202 contributions in 2026, 1202 all time; 0 pull requests (0 merged); current streak 0 days, longest 14 days; 5 followers; 12 forks; member since May 2023; 65 public repos. Top languages: Python, Jupyter Notebook, JavaScript, TypeScript, HTML.">
 
-<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,212 contributions, busiest day October 3 with 56.">
+<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,202 contributions, busiest day October 3 with 56.">
 
 <img src="./assets/projects.svg" width="100%" align="top" alt="Projects">
 
 <a href="https://github.com/Yasaswini-ch/snap-safe-india"><img src="./assets/card-snap-safe-india.svg" width="50%" align="top" alt="Snap Safe India. Photo privacy agent: finds what gives you away in a photo, hides only that, and checks again. Telugu, Hindi, Tamil."></a><a href="https://github.com/Yasaswini-ch/Fire-harmonize"><img src="./assets/card-Fire-harmonize.svg" width="50%" align="top" alt="Fire Harmonize. Harmonized MODIS and VIIRS active-fire records from NASA FIRMS. NASA Space Apps 2026."></a>
 <a href="https://github.com/Yasaswini-ch/reykjanes-sar-analysis"><img src="./assets/card-reykjanes-sar-analysis.svg" width="50%" align="top" alt="Reykjanes SAR Analysis. Volcano monitoring with radar, NASA Space Apps 2025."></a><a href="https://github.com/Yasaswini-ch/kachra-satya"><img src="./assets/card-kachra-satya.svg" width="50%" align="top" alt="Kachra Satya. Every waste promise deserves a receipt. Code for a Billion hackathon, waste management track."></a>
+<img src="./assets/hackathons.svg" width="100%" align="top" alt="Hackathons: Code for a Billion (Kachra Satya), NASA Space Apps 2026 (Fire Harmonize), Global Hack Week (umbrella-checker), iQOO City Battles 2026 (bill-compliance-scanner), Vibeathon 25 (MindMap.AI), NASA Space Apps 2025 (Reykjanes SAR).">
 <img src="./assets/achievements.svg" width="100%" align="top" alt="Achievements: NASA Space Apps Global Finalist (Top 105), Harvard ALP, McKinsey Forward, ML Lead at GDG On-Campus GVPCEW, GDG Solutions Global Nominee, Open Source Connect India NexFellow.">
 <img src="./assets/open-source.svg" width="100%" align="top" alt="Open source: 100+ students mentored, 5+ merged PRs, GSSoC 2025 campus ambassador, Open Source Connect India 2025 fellow.">
 <img src="./assets/learning.svg" width="100%" align="top" alt="Currently learning: advanced RAG, vector databases, multi-modal AI, MLOps, edge AI, platform engineering.">
@@ -23,7 +25,7 @@
 <img src="./assets/writing.svg" width="100%" align="top" alt="Recently updated repositories">
 
 <!-- writing:start -->
-<a href="https://github.com/Yasaswini-ch/mol2pat"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="mol2pat — Calibrated, uncertainty-aware ML for human pharmacokinetics… — updated 2026-12-21, 0 stars"></a>
+<a href="https://github.com/Yasaswini-ch/mol2pat"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="mol2pat — Calibrated, uncertainty-aware ML for human pharmacokinetics… — updated 2026-12-19, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/Hybrid-MLGA-CFLP"><img src="./assets/writing/post-2.svg" width="100%" align="top" alt="Hybrid-MLGA-CFLP — Hybrid Machine Learning + Genetic Algorithm solver for the… — updated 2026-11-24, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/Fire-harmonize"><img src="./assets/writing/post-3.svg" width="100%" align="top" alt="Fire-harmonize — Harmonized MODIS and VIIRS active-fire records from NASA… — updated 2026-11-15, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/snap-safe-india"><img src="./assets/writing/post-4.svg" width="100%" align="top" alt="snap-safe-india — Photo privacy agent for India: it looks at your photo like… — updated 2026-11-02, 1 stars"></a>

@@ -232,9 +232,9 @@ CARD_H = 200
 
 def build_projects_head():
     h = 120
-    body = heading(44, "projects", "// 04", MAGENTA) + f'''
+    body = heading(44, "projects", "// 05", MAGENTA) + f'''
 <g class="ln" style="animation-delay:.2s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> ls -l ~/projects</text></g>'''
-    return slice_svg(h, body, title="Projects", desc="Projects", text="~/projects// 02$ ls -l")
+    return slice_svg(h, body, title="Projects", desc="Projects", text="~/projects// 05$ ls -l")
 
 
 def build_card(p, side, delay, stars=None):
@@ -297,7 +297,7 @@ def build_stats(d):
     since = datetime.date.fromisoformat(d["created_at"][:10])
     yrs = (y - since).days // 365
     parts = []
-    parts.append(heading(44, "stats", "// 02"))
+    parts.append(heading(44, "stats", "// 03"))
     parts.append(f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> gh stats --user Yasaswini-ch</text></g>')
     # row 1 — big tiles
     tw, gap, ty, th = 182, 16, 118, 92
@@ -369,7 +369,7 @@ def build_stats(d):
         fy = dy + 16 + 76 + 30
     parts.append(f'<text x="{FR-36}" y="{fy}" text-anchor="end" fill="#484f58" style="font-size:11px">// last sync {d["updated"]}</text>')
     h = up40(fy + 16)
-    text = "".join(str(x) for x in ["~/stats// 02$ gh stats --user Yasaswini-ch dev stats", "".join(p for p in parts)])
+    text = "".join(str(x) for x in ["~/stats// 03$ gh stats --user Yasaswini-ch dev stats", "".join(p for p in parts)])
     text = re.sub(r"<[^>]+>", "", text) + "0123456789,—%.★()d"
     activity = (f"{d['contributions_year']} contributions in {d['year']}, {d['contributions_all']} all time"
                 if "contributions_year" in d else f"{d['commits_year']} commits in {d['year']}, {d['commits_all']} all time")
@@ -381,6 +381,85 @@ def build_stats(d):
     return slice_svg(h, "\n".join(parts), title="Stats", desc=desc, text=html.unescape(text))
 
 
+
+
+
+# ───────────────────────────── about / now building ─────────────────────────────
+ABOUT = [
+    ("name", "Yasaswini Chebolu"),
+    ("role", "AI/ML engineer · open-source contributor"),
+    ("education", "B.Tech CS & ML @ GVPCEW"),
+    ("location", "Andhra Pradesh, India"),
+    ("focus", "ML for health, climate and privacy"),
+    ("open to", "collaborations · research · mentoring"),
+]
+NOW_OVERRIDE = None     # e.g. ("mol2pat", "molecule to concentration-time curve"); None = latest pushed repo
+
+
+def build_about(articles):
+    parts = [heading(44, "about", "// 02", MAGENTA),
+             f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> whoami --verbose</text></g>']
+    bw = FR - 36 - X
+    by, bh = 118, 20 + len(ABOUT) * 28
+    rows = "\n".join(
+        f'<text x="{X+16}" y="{by+34+i*28}" xml:space="preserve"><tspan fill="{MAGENTA}">{e(k)}</tspan><tspan class="dim">{"." * (14 - len(k))}</tspan> <tspan class="fg">{e(v)}</tspan></text>'
+        for i, (k, v) in enumerate(ABOUT))
+    parts.append(f'''<g class="ln" style="animation-delay:.3s">
+<rect x="{X}" y="{by}" width="{bw}" height="{by and bh}" fill="{MAGENTA}" fill-opacity=".04" stroke="{MAGENTA}" stroke-opacity=".4"/>
+<path d="M{X} {by+12}V{by}H{X+12}" fill="none" stroke="{MAGENTA}" stroke-width="2"/>
+{rows}
+</g>''')
+    # now building: the most recently pushed repo, unless overridden
+    if NOW_OVERRIDE:
+        name, what = NOW_OVERRIDE
+    else:
+        a = articles[0] if articles else {"title": "something new", "published_at": ""}
+        name, _, what = a["title"].partition(" — ")
+    what = (what[:58].rsplit(" ", 1)[0] + "…") if len(what) > 58 else what
+    ny = by + bh + 22
+    parts.append(f'''<g class="ln" style="animation-delay:.6s">
+<rect x="{X}" y="{ny}" width="{bw}" height="44" fill="{GREEN}" fill-opacity=".06" stroke="{GREEN}" stroke-opacity=".5"/>
+<circle class="dot" cx="{X+20}" cy="{ny+22}" r="4" fill="{GREEN}"/>
+<text x="{X+38}" y="{ny+26}" letter-spacing="1.5" fill="{GREEN}" style="font-size:11px">NOW BUILDING</text>
+<text x="{X+164}" y="{ny+27}" font-weight="700" fill="#f0fbff" style="font-size:14px">{e(name)}</text>
+<text x="{X+164+len(name)*8.4+12}" y="{ny+27}" class="dim" style="font-size:13px">{e(what)}</text>
+</g>''')
+    h = up40(ny + 44 + 26)
+    text = ("~/about// 02$ whoami --verbose" + "".join(k + v for k, v in ABOUT) + "NOW BUILDING" + name + what + "…")
+    desc = "About: " + "; ".join(f"{k} {v}" for k, v in ABOUT) + f". Now building {name}."
+    return slice_svg(h, "\n".join(parts), title="About", desc=desc, text=text)
+
+
+# ───────────────────────────── hackathon timeline ─────────────────────────────
+HACKS = [
+    ("2026-11", "Code for a Billion · Waste Management", "Kachra Satya", GREEN),
+    ("2026-11", "NASA Space Apps Challenge 2026", "Fire Harmonize", AMBER),
+    ("2026-10", "Global Hack Week", "umbrella-checker", CYAN),
+    ("2026-09", "iQOO City Battles 2026", "bill-compliance-scanner", MAGENTA),
+    ("2025-11", "Vibeathon '25", "MindMap.AI", VIOLET),
+    ("2025-10", "NASA Space Apps Challenge 2025", "Reykjanes SAR", VIOLET),
+]
+
+
+def build_hackathons():
+    parts = [heading(44, "hackathons", "// 06", AMBER),
+             f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> git log --all --grep=hackathon</text></g>']
+    y0, rh = 124, 36
+    lx = X + 5
+    parts.append(f'<line x1="{lx}" y1="{y0}" x2="{lx}" y2="{y0 + (len(HACKS)-1)*rh + 4}" stroke="{AMBER}" stroke-opacity=".35"/>')
+    for i, (d, ev, proj, c) in enumerate(HACKS):
+        y = y0 + i * rh
+        parts.append(f'''<g class="ln" style="animation-delay:{.25 + i*.09:.2f}s">
+<circle cx="{lx}" cy="{y+2}" r="4.5" fill="#03040a" stroke="{c}" stroke-width="2"/>
+<circle cx="{lx}" cy="{y+2}" r="2" fill="{c}"/>
+<text x="{X+26}" y="{y+7}" class="dim" style="font-size:13px">{d}</text>
+<text x="{X+98}" y="{y+7}" class="fg" style="font-size:14px">{e(ev)}</text>
+<text x="{FR-36}" y="{y+7}" text-anchor="end" font-weight="700" fill="{c}" style="font-size:13px">{e(proj)}</text>
+</g>''')
+    h = up40(y0 + len(HACKS) * rh + 20)
+    text = "~/hackathons// 06$ git log --all --grep=hackathon" + "".join(d + ev + pr for d, ev, pr, _ in HACKS)
+    desc = "Hackathon timeline: " + "; ".join(f"{d} {ev} with {pr}" for d, ev, pr, _ in HACKS) + "."
+    return slice_svg(h, "\n".join(parts), title="Hackathons", desc=desc, text=text)
 
 
 # ───────────────────────── achievements / open source / learning ─────────────────────────
@@ -415,7 +494,7 @@ def wide_tile(x, y, w, h, label, title, sub, delay, c):
 
 
 def build_achievements():
-    parts = [heading(44, "achievements", "// 05", AMBER),
+    parts = [heading(44, "achievements", "// 07", AMBER),
              f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> cat ~/achievements.log</text></g>']
     cw, gap, y, th = (FR - 36 - X - 16) / 2, 16, 118, 80
     for i, (lab, sub, c) in enumerate(ACHIEVEMENTS):
@@ -423,25 +502,25 @@ def build_achievements():
         parts.append(wide_tile(X + col * (cw + gap), y + row * (th + 14), cw, th, f"0{i+1}", lab, sub, .25 + i * .08, c))
     rows = (len(ACHIEVEMENTS) + 1) // 2
     h = up40(y + rows * (th + 14) + 10)
-    text = "~/achievements// 05$ cat ~/achievements.log" + "".join(a + b for a, b, _ in ACHIEVEMENTS)
+    text = "~/achievements// 07$ cat ~/achievements.log" + "".join(a + b for a, b, _ in ACHIEVEMENTS)
     desc = "Achievements and leadership: " + "; ".join(f"{a.title()}, {b}" for a, b, _ in ACHIEVEMENTS) + "."
     return slice_svg(h, "\n".join(parts), title="Achievements", desc=desc, text=text)
 
 
 def build_opensource():
-    parts = [heading(44, "open-source", "// 06", GREEN),
+    parts = [heading(44, "open-source", "// 08", GREEN),
              f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> git shortlog --community</text></g>']
     tw, gap, ty, th = 182, 16, 118, 92
     for i, (lab, val, sub, c) in enumerate(OPENSOURCE):
         parts.append(tile(X + i * (tw + gap), ty, tw, th, lab, val, sub, .25 + i * .08, c=c))
     h = up40(ty + th + 24)
-    text = "~/open-source// 06$ git shortlog --community" + "".join(a + b + c for a, b, c, _ in OPENSOURCE)
+    text = "~/open-source// 08$ git shortlog --community" + "".join(a + b + c for a, b, c, _ in OPENSOURCE)
     desc = "Open source: " + "; ".join(f"{b} {a.lower()} ({c})" for a, b, c, _ in OPENSOURCE) + "."
     return slice_svg(h, "\n".join(parts), title="Open source", desc=desc, text=text)
 
 
 def build_learning():
-    parts = [heading(44, "learning", "// 07", VIOLET),
+    parts = [heading(44, "learning", "// 09", VIOLET),
              f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> git diff --stat skills</text></g>']
     cw, gap, y, th = (FR - 36 - X - 16) / 2, 16, 118, 124
     for i, (lab, c, items) in enumerate(LEARNING):
@@ -455,7 +534,7 @@ def build_learning():
 </g>''')
     h = up40(y + th + 24)
     flat = [t for _, _, ts in LEARNING for t in ts]
-    text = "~/learning// 07$ git diff --stat skills" + "".join(lab.upper() for lab, _, _ in LEARNING) + "".join(flat) + "+"
+    text = "~/learning// 09$ git diff --stat skills" + "".join(lab.upper() for lab, _, _ in LEARNING) + "".join(flat) + "+"
     desc = "Currently learning: " + "; ".join(flat) + "."
     return slice_svg(h, "\n".join(parts), title="Currently learning", desc=desc, text=text)
 
@@ -506,12 +585,12 @@ def build_whale(gif):
     stars = "".join(f'<circle class="tw" style="animation-delay:{d}s" cx="{gx+x}" cy="{gy+y}" r="{r}" fill="#e9defc"/>' for x, y, r, d in STARS)
     frame = (f'<path d="M{gx-8} {gy+16}V{gy-8}H{gx+16}M{gx+gw-16} {gy-8}H{gx+gw+8}V{gy+16}M{gx+gw+8} {gy+gh-16}V{gy+gh+8}H{gx+gw-16}M{gx+16} {gy+gh+8}H{gx-8}V{gy+gh-16}" '
              f'fill="none" stroke="{PURPLE}" stroke-width="2"/>')
-    parts = [heading(44, "whale", "// 08", PURPLE),
+    parts = [heading(44, "whale", "// 10", PURPLE),
              f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> git-tulkun --login {USER_NAME} <tspan fill="#484f58"># grows with your contributions, resets every Jan 1</tspan></text></g>',
              f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" fill="#0b0714"/>',
              f'<rect x="{gx}" y="{gy}" width="{gw}" height="{gh}" fill="url(#aura)"/>', stars, img, frame]
     h = up40(gy + gh + 30)
-    text = f"~/whale// 08$ git-tulkun --login {USER_NAME} # grows with your contributions, resets every Jan 1// the whale hatches after the first workflow run"
+    text = f"~/whale// 10$ git-tulkun --login {USER_NAME} # grows with your contributions, resets every Jan 1// the whale hatches after the first workflow run"
     css = "@keyframes tw{0%,100%{opacity:.15}50%{opacity:.7}}.tw{animation:tw 4.5s ease-in-out infinite}"
     defs = f'<radialGradient id="aura" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="{PURPLE}" stop-opacity=".22"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/></radialGradient>'
     return slice_svg(h, "\n".join(parts), title="Contribution whale",
@@ -528,7 +607,7 @@ STACK = [
 
 
 def build_stack():
-    parts = [heading(44, "stack", "// 09", VIOLET),
+    parts = [heading(44, "stack", "// 11", VIOLET),
              f'<g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> scan --loadout --top-level</text></g>']
     y, rowh = 126, 44
     cw = 0.6 * 13          # char advance at 13px
@@ -547,7 +626,7 @@ def build_stack():
         parts.append("</g>")
         y += rowh
     h = up40(y + 10)
-    text = "~/stack// 05$ scan --loadout --top-level›" + "".join(c + "".join(i) for c, i in STACK)
+    text = "~/stack// 11$ scan --loadout --top-level›" + "".join(c + "".join(i) for c, i in STACK)
     desc = "Tech stack. " + " ".join(f"{c}: {', '.join(i)}." for c, i in STACK)
     return slice_svg(h, "\n".join(parts), title="Tech stack", desc=desc, text=text)
 
@@ -558,10 +637,10 @@ BUBBLE = "M1.5 1.5h13v9h-7l-3.5 3v-3h-2.5z"
 
 
 def build_writing_head():
-    body = heading(44, "recent", "// 10", GREEN) + f'''
+    body = heading(44, "recent", "// 12", GREEN) + f'''
 <g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> git log --repos -n 5 <tspan fill="#484f58"># auto-updated</tspan></text></g>'''
     return slice_svg(120, body, title="Writing", desc="Recently updated repositories",
-                     text="~/recent// 06$ git log --repos -n 5 # auto-updated")
+                     text="~/recent// 12$ git log --repos -n 5 # auto-updated")
 
 
 def build_article_row(a, i):
@@ -780,7 +859,7 @@ def build_city(calendar, updated):
                        for i, t in enumerate(info) if t)
     legend = "".join(f'<rect x="{X + 52 + i*16}" y="{642}" width="11" height="11" fill="{c}"/>'
                      for i, c in enumerate(["#161b22"] + ROOFS))
-    body = heading(44, "contribution-city", "// 03", GREEN) + f'''
+    body = heading(44, "contribution-city", "// 04", GREEN) + f'''
 <g class="ln" style="animation-delay:.15s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> render-city --last 365d <tspan fill="#484f58"># one building per day</tspan></text></g>
 <g>{"".join(stars)}</g>
 <circle cx="{FR-80}" cy="{160}" r="40" fill="url(#moonglow)"/>
@@ -802,7 +881,7 @@ def build_city(calendar, updated):
             f"taller and brighter for busier days. {total:,} contributions"
             + (f", busiest day {busiest_d:%B} {busiest_d.day} with {busiest_n}" if busiest_n else "") + ".")
     return slice_svg(680, body, title="Contribution city", desc=desc,
-                     text="~/contribution-city// 03$ render-city --last 365d # one building per dayquietskyscraper",
+                     text="~/contribution-city// 04$ render-city --last 365d # one building per dayquietskyscraper",
                      css=css, defs=defs)
 
 
@@ -827,12 +906,14 @@ def main():
     write("links.svg", build_links_head())
     for k, (key, *_) in enumerate(LINKS):
         write(f"links/{key}.svg", build_link_button(k))
+    write("about.svg", build_about(articles))
     write("stats.svg", build_stats(stats))
     if (args.data / "calendar.json").exists():
         write("contribution-city.svg", build_city(json.load(open(args.data / "calendar.json", encoding="utf-8")), stats["updated"]))
     write("projects.svg", build_projects_head())
     for i, p in enumerate(PROJECTS):
         write(f"card-{p['slug']}.svg", build_card(p, "L" if i % 2 == 0 else "R", 0.3 + i * 0.12, stars))
+    write("hackathons.svg", build_hackathons())
     write("achievements.svg", build_achievements())
     write("open-source.svg", build_opensource())
     write("learning.svg", build_learning())
