@@ -214,6 +214,12 @@ def half_slice(h, side, body, *, title, desc, text, weights=(400, 700)):
 
 
 PROJECTS = [
+    dict(slug="Development-of-AI-Based-Startup-Idea-Validator-with-Market-Analysis-Assistance", file="affinity", name="Affinity",
+         url="https://github.com/Yasaswini-ch/Development-of-AI-Based-Startup-Idea-Validator-with-Market-Analysis-Assistance",
+         tag="MULTI-AGENT AI · LIVE APP", tagc=CYAN, c=CYAN, stars=0, featured=True,
+         stack="Python · FastAPI · React · LangGraph · CrewAI · PostgreSQL",
+         metrics=[("679", "TESTS"), ("17", "STEPS"), ("8", "TABS")],
+         desc="Evidence-grounded startup idea validation. A multi-agent pipeline searches the live web, then builds an 8-tab dossier with every claim labelled Grounded or Inferred."),
     dict(slug="snap-safe-india", name="Snap Safe India", url="https://github.com/Yasaswini-ch/snap-safe-india",
          tag="PRIVACY AGENT", tagc=MAGENTA, c=MAGENTA, stars=1, stack="Python · Web · Telegram bot",
          desc="Finds what gives you away in a photo (Aadhaar, plates, UPI), hides only that, and checks again. Telugu, Hindi, Tamil."),
@@ -235,6 +241,48 @@ def build_projects_head():
     body = heading(44, "projects", "// 05", MAGENTA) + f'''
 <g class="ln" style="animation-delay:.2s"><text x="{X}" y="96" class="dim"><tspan class="gr">$</tspan> ls -l ~/projects</text></g>'''
     return slice_svg(h, body, title="Projects", desc="Projects", text="~/projects// 05$ ls -l")
+
+
+def build_feature_card(p, stars=None):
+    """Full-width card for the headline project."""
+    c = p.get("c", CYAN)
+    n = stars.get(p["slug"], p["stars"]) if stars else p["stars"]
+    x0, y0, cw, ch, pad, cut = X, 12, FR - 36 - X, 176, 20, 16
+    tx = x0 + pad
+    box = f"M{x0} {y0}H{x0+cw-cut}L{x0+cw} {y0+cut}V{y0+ch}H{x0+cut}L{x0} {y0+ch-cut}Z"
+    lines = textwrap.wrap(p["desc"], 56)
+    assert len(lines) <= 3, lines
+    tag_w = len(p["tag"]) * 7.6 + 16
+    title_w = len(p["name"]) * 12.2
+    desc = "\n".join(f'<text x="{tx}" y="{y0+92 + i*20}" class="fg" style="font-size:13px">{e(l)}</text>' for i, l in enumerate(lines))
+    # metric blocks on the right
+    mx0, mw = x0 + cw - pad - 3 * 96, 96
+    mets = []
+    for k, (num, lab) in enumerate(p["metrics"]):
+        mx = mx0 + k * mw
+        mets.append(f'''<path d="M{mx} {y0+34}V{y0+104}" stroke="{c}" stroke-opacity=".3"/>
+<text x="{mx+14}" y="{y0+72}" font-weight="700" fill="{c}" filter="url(#g)" opacity=".55" style="font-size:30px">{e(num)}</text>
+<text x="{mx+14}" y="{y0+72}" font-weight="700" fill="{c}" style="font-size:30px">{e(num)}</text>
+<text x="{mx+14}" y="{y0+92}" letter-spacing="1.5" class="dim" style="font-size:10.5px">{e(lab)}</text>''')
+    star = f'<path transform="translate({x0+cw-pad-len(str(n))*7.2-22} {y0+146}) scale(.55)" d="M10 0l2.9 6.6 7.1.6-5.4 4.7 1.6 7L10 15.2 3.8 18.9l1.6-7L0 7.2l7.1-.6z" fill="#e3b341"/>'
+    body = f'''<g class="ln" style="animation-delay:.3s">
+<path d="{box}" fill="{c}" fill-opacity=".04"/>
+<path d="{box}" fill="none" stroke="{c}" stroke-opacity=".45"/>
+<path d="M{x0+cw-cut} {y0}L{x0+cw} {y0+cut}" stroke="{c}" stroke-width="2"/>
+<text x="{tx}" y="{y0+36}" font-weight="700" fill="{c}" filter="url(#g)" opacity=".6" style="font-size:21px">{e(p["name"])}</text>
+<text x="{tx}" y="{y0+36}" font-weight="700" fill="{c}" style="font-size:21px">{e(p["name"])}</text>
+<path d="M{tx+title_w+12} {y0+32}l8-8M{tx+title_w+14} {y0+24}h6v6" fill="none" stroke="{c}" stroke-width="1.6"/>
+<rect x="{tx}" y="{y0+50}" width="{tag_w}" height="18" fill="none" stroke="{c}" stroke-opacity=".8"/>
+<text x="{tx+8}" y="{y0+63}" letter-spacing="1" fill="{c}" style="font-size:11px">{e(p["tag"])}</text>
+{desc}
+<text x="{tx}" y="{y0+158}" class="dim" style="font-size:12px">{e(p["stack"])}</text>
+{"".join(mets)}
+{star}
+<text x="{x0+cw-pad}" y="{y0+158}" text-anchor="end" class="dim" style="font-size:12px">{n}</text>
+</g>'''
+    text = p["name"] + p["tag"] + p["desc"] + p["stack"] + str(n) + "".join(a + b for a, b in p["metrics"])
+    return slice_svg(CARD_H, body, title=p["name"],
+                     desc=f'{p["name"]}: {p["desc"]} {", ".join(a + " " + b.lower() for a, b in p["metrics"])}. Built with {p["stack"].replace(" · ", ", ")}.', text=text)
 
 
 def build_card(p, side, delay, stars=None):
@@ -925,7 +973,11 @@ def main():
     if (args.data / "calendar.json").exists():
         write("contribution-city.svg", build_city(json.load(open(args.data / "calendar.json", encoding="utf-8")), stats["updated"]))
     write("projects.svg", build_projects_head())
-    for i, p in enumerate(PROJECTS):
+    small = [p for p in PROJECTS if not p.get("featured")]
+    for p in PROJECTS:
+        if p.get("featured"):
+            write(f"card-{p.get('file', p['slug'])}.svg", build_feature_card(p, stars))
+    for i, p in enumerate(small):
         write(f"card-{p['slug']}.svg", build_card(p, "L" if i % 2 == 0 else "R", 0.3 + i * 0.12, stars))
     write("hackathons.svg", build_hackathons())
     write("achievements.svg", build_achievements())
