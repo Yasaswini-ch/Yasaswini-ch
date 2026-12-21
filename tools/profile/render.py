@@ -464,6 +464,7 @@ def build_hackathons():
 
 # ───────────────────────── achievements / open source / learning ─────────────────────────
 ACHIEVEMENTS = [
+    ("NSRI GLOBAL RESEARCH HACKATHON", "Top 5 Health Track · #26 Overall", GREEN),
     ("NASA SPACE APPS CHALLENGE", "Global Finalist · Top 105", AMBER),
     ("HARVARD ALP", "Accelerated Leadership Program", MAGENTA),
     ("MCKINSEY FORWARD", "Strategic development program", CYAN),
