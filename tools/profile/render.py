@@ -436,6 +436,7 @@ HACKS = [
     ("2026-11", "NASA Space Apps Challenge 2026", "Fire Harmonize", AMBER),
     ("2026-10", "Global Hack Week", "umbrella-checker", CYAN),
     ("2026-09", "iQOO City Battles 2026", "bill-compliance-scanner", MAGENTA),
+    ("2026-07", "NSRI Summer Research Hackathon 2026", "Health track · research", PURPLE),
     ("2025-11", "Vibeathon '25", "MindMap.AI", VIOLET),
     ("2025-10", "NASA Space Apps Challenge 2025", "Reykjanes SAR", VIOLET),
 ]
@@ -464,7 +465,7 @@ def build_hackathons():
 
 # ───────────────────────── achievements / open source / learning ─────────────────────────
 ACHIEVEMENTS = [
-    ("NSRI GLOBAL RESEARCH HACKATHON", "Top 5 Health Track · #26 Overall", GREEN),
+    ("NSRI SUMMER RESEARCH HACKATHON", "Top 5 Health Track · #26 of 100 Finalists", GREEN),
     ("NASA SPACE APPS CHALLENGE", "Global Finalist · Top 105", AMBER),
     ("HARVARD ALP", "Accelerated Leadership Program", MAGENTA),
     ("MCKINSEY FORWARD", "Strategic development program", CYAN),
