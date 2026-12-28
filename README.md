@@ -28,7 +28,7 @@
 <img src="./assets/writing.svg" width="100%" align="top" alt="Recently updated repositories">
 
 <!-- writing:start -->
-<a href="https://github.com/Yasaswini-ch/mol2pat"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="mol2pat — Calibrated, uncertainty-aware ML for human pharmacokinetics… — updated 2026-12-26, 0 stars"></a>
+<a href="https://github.com/Yasaswini-ch/mol2pat"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="mol2pat — Calibrated, uncertainty-aware ML for human pharmacokinetics… — updated 2026-12-27, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/Hybrid-MLGA-CFLP"><img src="./assets/writing/post-2.svg" width="100%" align="top" alt="Hybrid-MLGA-CFLP — Hybrid Machine Learning + Genetic Algorithm solver for the… — updated 2026-11-24, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/Fire-harmonize"><img src="./assets/writing/post-3.svg" width="100%" align="top" alt="Fire-harmonize — Harmonized MODIS and VIIRS active-fire records from NASA… — updated 2026-11-15, 0 stars"></a>
 <a href="https://github.com/Yasaswini-ch/snap-safe-india"><img src="./assets/writing/post-4.svg" width="100%" align="top" alt="snap-safe-india — Photo privacy agent for India: it looks at your photo like… — updated 2026-11-02, 1 stars"></a>
