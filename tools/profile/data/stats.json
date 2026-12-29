@@ -74,7 +74,7 @@
   },
   "repo_count": 65,
   "languages": {
-    "Python": 516211758,
+    "Python": 516213061,
     "C++": 21220862,
     "Cython": 16478824,
     "Jupyter Notebook": 6361679,
@@ -106,11 +106,11 @@
     "Lua": 278
   },
   "year": 2026,
-  "commits_year": 1193,
-  "commits_all": 1549,
-  "contributions_year": 1246,
-  "contributions_all": 1650,
-  "streak_current": 0,
+  "commits_year": 1195,
+  "commits_all": 1551,
+  "contributions_year": 1248,
+  "contributions_all": 1652,
+  "streak_current": 1,
   "streak_longest": 14,
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
