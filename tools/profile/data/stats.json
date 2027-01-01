@@ -74,7 +74,7 @@
   },
   "repo_count": 65,
   "languages": {
-    "Python": 516281572,
+    "Python": 516315134,
     "C++": 21220862,
     "Cython": 16478824,
     "Jupyter Notebook": 6361679,
@@ -88,8 +88,8 @@
     "PowerShell": 168359,
     "XSLT": 161989,
     "Dart": 143395,
+    "TeX": 125275,
     "Meson": 120136,
-    "TeX": 72737,
     "Roff": 49891,
     "Smarty": 34071,
     "SCSS": 21291,
@@ -105,12 +105,12 @@
     "Java": 519,
     "Lua": 278
   },
-  "year": 2026,
-  "commits_year": 1253,
-  "commits_all": 1609,
-  "contributions_year": 1306,
-  "contributions_all": 1710,
-  "streak_current": 0,
+  "year": 2027,
+  "commits_year": 0,
+  "commits_all": 1629,
+  "contributions_year": 0,
+  "contributions_all": 1730,
+  "streak_current": 1,
   "streak_longest": 14,
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
